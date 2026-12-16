@@ -9,6 +9,9 @@
 
 <h4>Classification:</h4>  <a href="3. CLASSIFICATION.md">Classification.md</a>
 
+<br/>
+
+<h4>Association:</h4> [5. ASSOCIATION_RULE_LEARNING.md](5.%20ASSOCIATION_RULE_LEARNING.md)
 
 
 
