@@ -11,7 +11,7 @@
 
 <br/>
 
-<h4>Association:</h4> [5. ASSOCIATION_RULE_LEARNING.md](5.%20ASSOCIATION_RULE_LEARNING.md)
+<h4>Association:</h4> <a href="5. ASSOCIATION_RULE_LEARNING">5. ASSOCIATION_RULE_LEARNING</a>
 
 
 
