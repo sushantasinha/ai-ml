@@ -5,13 +5,16 @@
 
 <h4>Regression:</h4> Regression models (both linear and non-linear) are used for predicting a real value, like salary for example. If your independent variable is time, then you are forecasting future values, otherwise your model is predicting present but unknown values.     
 
+<a href="2. REGRESSION.md">Regression.md</a>
+
+
 <br/>
 
 <h4>Classification:</h4>  <a href="3. CLASSIFICATION.md">Classification.md</a>
 
 <br/>
 
-<h4>Association:</h4> <a href="5. ASSOCIATION_RULE_LEARNING">5. ASSOCIATION_RULE_LEARNING</a>
+<h4>Association:</h4> <a href="5. ASSOCIATION_RULE_LEARNING.md">5. Association Rule Learning</a>
 
 
 
